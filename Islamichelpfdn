@@ -1,0 +1,466 @@
+```html
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ইসলামিক আর্থিক সাহায্য ফাউন্ডেশন - আবেদন ফরম</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri & Noto Sans Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            300: '#fde68a',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f3f7f5;
+            background-image: radial-gradient(#065f46 0.4px, transparent 0.4px);
+            background-size: 24px 24px;
+            background-position: 0 0;
+        }
+        .pattern-bg {
+            background-color: #064e3b;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230d7a5b' fill-opacity='0.25'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        @media print {
+            body { background: #fff !important; }
+            .no-print { display: none !important; }
+            .print-shadow-none { box-shadow: none !important; border: 1px solid #d1d5db !important; }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Header / Hero Banner -->
+    <header class="pattern-bg text-white shadow-lg border-b-4 border-gold-500 no-print">
+        <div class="max-w-4xl mx-auto px-4 py-8 sm:py-10 text-center">
+            <!-- Minimalist Islamic Emblem (Crescent & Star + Hands) -->
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-emerald-800/80 border-2 border-gold-400 mb-4 shadow-inner">
+                <svg class="w-9 h-9 text-gold-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 6.75l.65 1.35 1.48.21-1.07 1.04.25 1.48-1.31-.69-1.31.69.25-1.48-1.07-1.04 1.48-.21L16.5 6.75z" />
+                </svg>
+            </div>
+            <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-white mb-2">
+                ইসলামিক আর্থিক সাহায্য ফাউন্ডেশন
+            </h1>
+            <p class="text-gold-300 text-base sm:text-lg font-medium max-w-xl mx-auto">
+                অসহায় ও দরিদ্র মানুষের কল্যাণে আপনার পাশে
+            </p>
+            <div class="mt-4 inline-flex items-center gap-2 bg-emerald-900/70 px-4 py-1.5 rounded-full text-xs sm:text-sm text-emerald-100 border border-emerald-700/60">
+                <svg class="w-4 h-4 text-gold-400" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                অফিসিয়াল অনলাইন আবেদন ফরম
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-3xl w-full mx-auto px-4 py-6 sm:py-10">
+
+        <!-- Application Form Card -->
+        <div id="formContainer" class="bg-white rounded-2xl shadow-xl border border-emerald-100 overflow-hidden transition-all duration-300">
+            <!-- Form Top Bar -->
+            <div class="bg-emerald-50 border-b border-emerald-100 px-6 py-4 flex items-center justify-between">
+                <div>
+                    <h2 class="text-lg sm:text-xl font-bold text-emerald-900">আর্থিক সহায়তার আবেদন ফরম</h2>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-0.5">অনুগ্রহ করে নিচের প্রতিটি তথ্য সঠিকভাবে পূরণ করুন (<span class="text-red-500">*</span> চিহ্নিত ঘরগুলো আবশ্যক)।</p>
+                </div>
+                <span class="hidden sm:inline-block px-3 py-1 bg-gold-100 text-gold-700 text-xs font-semibold rounded-full border border-gold-300">
+                    বছর ২০২৬
+                </span>
+            </div>
+
+            <form id="aidForm" class="p-6 sm:p-8 space-y-6" novalidate>
+                
+                <!-- Section 1: Personal Info -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4 pb-2 border-b border-slate-100">
+                        <span class="w-7 h-7 rounded-full bg-emerald-800 text-white text-sm font-bold flex items-center justify-center">১</span>
+                        <h3 class="text-base sm:text-lg font-semibold text-emerald-900">আবেদনকারীর ব্যক্তিগত তথ্য</h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                        <!-- Full Name -->
+                        <div class="sm:col-span-2">
+                            <label for="fullName" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                আবেদনকারীর পূর্ণ নাম <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="fullName" name="fullName" placeholder="উদাহরণ: মোঃ আব্দুল করিম"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-fullName">অনুগ্রহ করে আবেদনকারীর পূর্ণ নাম লিখুন।</p>
+                        </div>
+
+                        <!-- Father/Husband Name -->
+                        <div>
+                            <label for="guardianName" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                পিতা / স্বামীর নাম <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="guardianName" name="guardianName" placeholder="পিতা বা স্বামীর নাম লিখুন"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-guardianName">অনুগ্রহ করে পিতা বা স্বামীর নাম লিখুন।</p>
+                        </div>
+
+                        <!-- Phone Number -->
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                মোবাইল নম্বর <span class="text-red-500">*</span>
+                            </label>
+                            <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" maxlength="11"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-phone">অনুগ্রহ করে সঠিক ১১ ডিজিটের মোবাইল নম্বর দিন।</p>
+                        </div>
+
+                        <!-- NID / Birth Cert -->
+                        <div>
+                            <label for="nid" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                জাতীয় পরিচয়পত্র / জন্ম নিবন্ধন নম্বর <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="nid" name="nid" placeholder="NID বা জন্ম নিবন্ধন নম্বর"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-nid">অনুগ্রহ করে পরিচয়পত্র বা জন্ম নিবন্ধন নম্বর দিন।</p>
+                        </div>
+
+                        <!-- Assistance Type -->
+                        <div>
+                            <label for="aidType" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                সহায়তার ধরন <span class="text-red-500">*</span>
+                            </label>
+                            <select id="aidType" name="aidType"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                                <option value="">-- নির্বাচন করুন --</option>
+                                <option value="চিকিৎসা সহায়তা">চিকিৎসা সহায়তা</option>
+                                <option value="শিক্ষা সহায়তা">শিক্ষা সহায়তা</option>
+                                <option value="খাদ্য সহায়তা">খাদ্য সহায়তা</option>
+                                <option value="গৃহনির্মাণ">গৃহনির্মাণ</option>
+                                <option value="ব্যবসায়িক/স্বাবলম্বী সহায়তা">ব্যবসায়িক/স্বাবলম্বী সহায়তা</option>
+                                <option value="অন্যান্য">অন্যান্য</option>
+                            </select>
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-aidType">অনুগ্রহ করে সহায়তার ধরন নির্বাচন করুন।</p>
+                        </div>
+
+                        <!-- Full Address -->
+                        <div class="sm:col-span-2">
+                            <label for="address" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                বর্তমান ঠিকানা (গ্রাম, উপজেলা, জেলা) <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="address" name="address" placeholder="গ্রাম/রাস্তা, ডাকঘর, উপজেলা, জেলা"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-address">অনুগ্রহ করে আপনার সম্পূর্ণ বর্তমান ঠিকানা লিখুন।</p>
+                        </div>
+
+                        <!-- Reason -->
+                        <div class="sm:col-span-2">
+                            <label for="reason" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                আবেদনের সংক্ষিপ্ত কারণ
+                            </label>
+                            <textarea id="reason" name="reason" rows="3" placeholder="কেন আর্থিক সহায়তা প্রয়োজন তা সংক্ষেপে লিখুন..."
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition resize-none"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2: Payment Info -->
+                <div class="pt-2">
+                    <div class="flex items-center gap-2 mb-4 pb-2 border-b border-slate-100">
+                        <span class="w-7 h-7 rounded-full bg-emerald-800 text-white text-sm font-bold flex items-center justify-center">২</span>
+                        <h3 class="text-base sm:text-lg font-semibold text-emerald-900">পেমেন্ট ও যাচাইকরণ ফি তথ্য</h3>
+                    </div>
+
+                    <!-- Payment Instructions Box -->
+                    <div class="bg-amber-50/80 border border-gold-400/60 rounded-xl p-4 sm:p-5 mb-5">
+                        <div class="flex items-start gap-3">
+                            <div class="p-2 bg-gold-100 rounded-lg text-gold-600 shrink-0 mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                            </div>
+                            <div class="text-sm text-slate-700 leading-relaxed">
+                                <p class="font-semibold text-emerald-900 mb-1">পেমেন্ট নির্দেশনা (আবেদন ফি / যাচাইকরণ চার্জ):</p>
+                                <p>আবেদনটি প্রক্রিয়াকরণ ও যাচাইকরণের জন্য নিচের যেকোনো একটি নম্বরে <strong class="text-emerald-900">সেন্ড মানি</strong> করে ট্রানজেকশন আইডি (TrxID) সংগ্রহ করুন।</p>
+                            </div>
+                        </div>
+
+                        <!-- Payment Numbers Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+                            <!-- bKash -->
+                            <div class="bg-white rounded-xl p-3 border border-pink-200 flex items-center justify-between shadow-sm">
+                                <div>
+                                    <span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded bg-pink-600 text-white mb-1">বিকাশ (Personal)</span>
+                                    <p class="font-bold text-slate-800 text-sm tracking-wide" id="num-bkash">01922-409082</p>
+                                </div>
+                                <button type="button" onclick="copyNumber('01922409082', this)"
+                                    class="p-2 text-xs font-medium text-pink-700 bg-pink-50 hover:bg-pink-100 rounded-lg transition border border-pink-200">
+                                    কপি
+                                </button>
+                            </div>
+                            <!-- Nagad -->
+                            <div class="bg-white rounded-xl p-3 border border-orange-200 flex items-center justify-between shadow-sm">
+                                <div>
+                                    <span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded bg-orange-500 text-white mb-1">নগদ (Personal)</span>
+                                    <p class="font-bold text-slate-800 text-sm tracking-wide" id="num-nagad">01922-409082</p>
+                                </div>
+                                <button type="button" onclick="copyNumber('01922409082', this)"
+                                    class="p-2 text-xs font-medium text-orange-700 bg-orange-50 hover:bg-orange-100 rounded-lg transition border border-orange-200">
+                                    কপি
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Method Selector -->
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-slate-700 mb-2">
+                            পেমেন্ট মাধ্যম নির্বাচন করুন <span class="text-red-500">*</span>
+                        </label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="paymentMethod" value="বিকাশ (bKash)" class="peer sr-only" checked>
+                                <div class="text-center py-2.5 px-2 rounded-xl border border-slate-300 bg-white peer-checked:border-emerald-700 peer-checked:bg-emerald-50 peer-checked:text-emerald-900 peer-checked:font-semibold transition text-sm">
+                                    বিকাশ
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="paymentMethod" value="নগদ (Nagad)" class="peer sr-only">
+                                <div class="text-center py-2.5 px-2 rounded-xl border border-slate-300 bg-white peer-checked:border-emerald-700 peer-checked:bg-emerald-50 peer-checked:text-emerald-900 peer-checked:font-semibold transition text-sm">
+                                    নগদ
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Sender Number & TrxID -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                        <div>
+                            <label for="senderNumber" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                যে নম্বর থেকে টাকা পাঠিয়েছেন <span class="text-red-500">*</span>
+                            </label>
+                            <input type="tel" id="senderNumber" name="senderNumber" placeholder="01XXXXXXXXX" maxlength="11"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-senderNumber">সঠিক ১১ ডিজিটের প্রেরক নম্বর দিন।</p>
+                        </div>
+                        <div>
+                            <label for="trxId" class="block text-sm font-medium text-slate-700 mb-1.5">
+                                ট্রানজেকশন আইডি (TrxID) <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="trxId" name="trxId" placeholder="উদাহরণ: 9J4K8L2M1P"
+                                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 uppercase focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition">
+                            <p class="text-xs text-red-600 mt-1 hidden" id="err-trxId">অনুগ্রহ করে সঠিক ট্রানজেকশন আইডি লিখুন।</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit"
+                        class="w-full bg-emerald-800 hover:bg-emerald-900 active:scale-[0.99] text-white font-bold text-base sm:text-lg py-3.5 px-6 rounded-xl shadow-lg shadow-emerald-900/20 transition flex items-center justify-center gap-2 border border-emerald-700">
+                        <span>আবেদন সাবমিট করুন</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                        </svg>
+                    </button>
+                    <p class="text-center text-xs text-slate-500 mt-3">
+                        আপনার প্রদত্ত সকল তথ্য সম্পূর্ণ গোপন ও নিরাপদ রাখা হবে।
+                    </p>
+                </div>
+            </form>
+        </div>
+
+        <!-- Confirmation / Complete View (Hidden by default) -->
+        <div id="confirmationContainer" class="hidden bg-white rounded-2xl shadow-xl border border-emerald-200 overflow-hidden print-shadow-none">
+            <div class="bg-emerald-800 text-white px-6 py-8 text-center">
+                <!-- Green Checkmark Icon -->
+                <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-emerald-700 border-4 border-emerald-500 mb-4 shadow-lg">
+                    <svg class="w-11 h-11 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-bold mb-2">আবেদন সফলভাবে সম্পন্ন হয়েছে!</h2>
+                <p class="text-emerald-100 text-sm sm:text-base max-w-md mx-auto">
+                    ইসলামিক আর্থিক সাহায্য ফাউন্ডেশনে আপনার আবেদনটি গৃহীত হয়েছে। যাচাই-বাছাই শেষে শীঘ্রই আপনার সাথে যোগাযোগ করা হবে।
+                </p>
+            </div>
+
+            <div class="p-6 sm:p-8">
+                <!-- Tracking ID Badge -->
+                <div class="bg-emerald-50 border border-dashed border-emerald-600 rounded-xl p-4 text-center mb-6">
+                    <p class="text-xs sm:text-sm text-emerald-800 font-medium mb-1">আপনার আবেদন ট্র্যাকিং আইডি</p>
+                    <p id="trackingId" class="text-2xl sm:text-3xl font-bold text-emerald-950 tracking-wider font-mono">IAAF-2026-0000</p>
+                    <p class="text-[11px] text-slate-500 mt-1">ভবিষ্যৎ অনুসন্ধানের জন্য এই আইডিটি সংরক্ষণ করুন।</p>
+                </div>
+
+                <!-- Summary Table -->
+                <h3 class="text-base font-bold text-slate-800 mb-3 border-b border-slate-200 pb-2">আবেদনের সারসংক্ষেপ</h3>
+                <div class="bg-slate-50 rounded-xl border border-slate-200 divide-y divide-slate-200 text-sm sm:text-base">
+                    <div class="flex justify-between px-4 py-3">
+                        <span class="text-slate-600">আবেদনকারীর নাম:</span>
+                        <span id="sum-name" class="font-semibold text-slate-900 text-right">-</span>
+                    </div>
+                    <div class="flex justify-between px-4 py-3">
+                        <span class="text-slate-600">মোবাইল নম্বর:</span>
+                        <span id="sum-phone" class="font-semibold text-slate-900 text-right">-</span>
+                    </div>
+                    <div class="flex justify-between px-4 py-3">
+                        <span class="text-slate-600">সহায়তার ধরন:</span>
+                        <span id="sum-aidType" class="font-semibold text-emerald-800 text-right">-</span>
+                    </div>
+                    <div class="flex justify-between px-4 py-3">
+                        <span class="text-slate-600">পেমেন্ট মাধ্যম:</span>
+                        <span id="sum-paymentMethod" class="font-semibold text-slate-900 text-right">-</span>
+                    </div>
+                    <div class="flex justify-between px-4 py-3">
+                        <span class="text-slate-600">ট্রানজেকশন আইডি (TrxID):</span>
+                        <span id="sum-trxId" class="font-bold text-slate-900 font-mono text-right">-</span>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="mt-8 flex flex-col sm:flex-row gap-3 no-print">
+                    <button type="button" onclick="window.print()"
+                        class="flex-1 bg-emerald-800 hover:bg-emerald-900 text-white font-semibold py-3 px-5 rounded-xl shadow transition flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                        </svg>
+                        <span>রিসিট প্রিন্ট / ডাউনলোড</span>
+                    </button>
+                    <button type="button" onclick="resetForm()"
+                        class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-3 px-5 rounded-xl border border-slate-300 transition flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                        </svg>
+                        <span>নতুন আবেদন করুন</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-200/80 text-center py-6 px-4 text-xs sm:text-sm no-print">
+        <p class="font-medium text-emerald-100">© ২০২৬ ইসলামিক আর্থিক সাহায্য ফাউন্ডেশন। সর্বস্বত্ব সংরক্ষিত।</p>
+        <p class="mt-1 text-emerald-300/60">অসহায় মানুষের সেবায় নিবেদিত একটি অরাজনৈতিক ও কল্যাণমূলক প্রতিষ্ঠান।</p>
+    </footer>
+
+    <script>
+        // Copy to clipboard helper using execCommand for iframe compatibility
+        function copyNumber(text, btn) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const originalText = btn.innerText;
+            btn.innerText = 'কপি হয়েছে!';
+            btn.classList.add('bg-emerald-600', 'text-white', 'border-emerald-600');
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.remove('bg-emerald-600', 'text-white', 'border-emerald-600');
+            }, 1800);
+        }
+
+        // Form Validation & Submission
+        const aidForm = document.getElementById('aidForm');
+        const formContainer = document.getElementById('formContainer');
+        const confirmationContainer = document.getElementById('confirmationContainer');
+
+        function showError(id, show) {
+            const errEl = document.getElementById('err-' + id);
+            const inputEl = document.getElementById(id);
+            if (!errEl || !inputEl) return;
+            if (show) {
+                errEl.classList.remove('hidden');
+                inputEl.classList.add('border-red-500');
+            } else {
+                errEl.classList.add('hidden');
+                inputEl.classList.remove('border-red-500');
+            }
+        }
+
+        aidForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            let isValid = true;
+            const fullName = document.getElementById('fullName').value.trim();
+            const guardianName = document.getElementById('guardianName').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const nid = document.getElementById('nid').value.trim();
+            const aidType = document.getElementById('aidType').value;
+            const address = document.getElementById('address').value.trim();
+            const senderNumber = document.getElementById('senderNumber').value.trim();
+            const trxId = document.getElementById('trxId').value.trim();
+            const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+
+            const phoneRegex = /^01[3-9]\d{8}$/;
+
+            if (fullName.length < 2) { showError('fullName', true); isValid = false; } else { showError('fullName', false); }
+            if (guardianName.length < 2) { showError('guardianName', true); isValid = false; } else { showError('guardianName', false); }
+            if (!phoneRegex.test(phone)) { showError('phone', true); isValid = false; } else { showError('phone', false); }
+            if (nid.length < 5) { showError('nid', true); isValid = false; } else { showError('nid', false); }
+            if (!aidType) { showError('aidType', true); isValid = false; } else { showError('aidType', false); }
+            if (address.length < 5) { showError('address', true); isValid = false; } else { showError('address', false); }
+            if (!phoneRegex.test(senderNumber)) { showError('senderNumber', true); isValid = false; } else { showError('senderNumber', false); }
+            if (trxId.length < 5) { showError('trxId', true); isValid = false; } else { showError('trxId', false); }
+
+            if (!isValid) {
+                return;
+            }
+
+            // Generate Tracking ID: IAAF-2026-XXXX
+            const randomNum = Math.floor(1000 + Math.random() * 9000);
+            const trackingId = `IAAF-2026-${randomNum}`;
+
+            // Populate Confirmation Summary
+            document.getElementById('trackingId').innerText = trackingId;
+            document.getElementById('sum-name').innerText = fullName;
+            document.getElementById('sum-phone').innerText = phone;
+            document.getElementById('sum-aidType').innerText = aidType;
+            document.getElementById('sum-paymentMethod').innerText = paymentMethod;
+            document.getElementById('sum-trxId').innerText = trxId.toUpperCase();
+
+            // Smoothly switch views
+            formContainer.classList.add('hidden');
+            confirmationContainer.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        function resetForm() {
+            aidForm.reset();
+            confirmationContainer.classList.add('hidden');
+            formContainer.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+```
